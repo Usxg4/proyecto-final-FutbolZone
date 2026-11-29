@@ -1,8 +1,11 @@
-# proyecto-final-FutbolZone
-FútbolZone es una página web dedicada al fútbol que permite explorar equipos, conocer jugadores, consultar información de clubes y descubrir noticias del mundo futbolístico.
+# FútbolZone
+
+FútbolZone es una página web dedicada al mundo del fútbol. Permite explorar equipos, jugadores, partidos y noticias, además de buscar contenido fácilmente.
+
+El proyecto está creado con HTML, CSS y JavaScript.
 
 ## Integrantes
-### Euliser Andres Urrego
-### Santiago Luna
-### Kevin Suarez
-### Alex Hernandez
+- Euliser Andres Urrego
+- Santiago Luna
+- Kevin Suarez
+- Alex Hernandez
