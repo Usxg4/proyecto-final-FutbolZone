@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FútbolZone: equipos, jugadores, partidos y noticias del mundo del fútbol.">
+    <title>FútbolZone | Tu mundo del fútbol</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a href="#inicio" class="logo">⚽ Fútbol<span>Zone</span></a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            ☰
+        </button>
+
+        <nav id="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#equipos">Equipos</a>
+            <a href="#jugadores">Jugadores</a>
+            <a href="#partidos">Partidos</a>
+            <a href="#noticias">Noticias</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section id="inicio" class="portada">
+            <div class="portada-contenido">
+                <span class="etiqueta">EL MUNDO DEL FÚTBOL</span>
+
+                <h1>
+                    La pasión por el fútbol
+                    <span>se vive aquí.</span>
+                </h1>
+
+                <p>
+                    Descubre equipos, conoce grandes jugadores
+                    y mantente al tanto del mundo futbolístico.
+                </p>
+
+                <div class="buscador">
+                    <span class="lupa">⌕</span>
+
+                    <input
+                        type="text"
+                        id="buscar"
+                        placeholder="Busca equipos, jugadores, partidos o noticias..."
+                        autocomplete="off"
+                    >
+
+                    <button id="limpiar" type="button">Limpiar</button>
+                </div>
+
+                <a href="#equipos" class="boton-principal">
+                    Explorar FútbolZone →
+                </a>
+            </div>
+
+            <div class="portada-decoracion">⚽</div>
+        </section>
+
+        <!-- EQUIPOS -->
+        <section id="equipos" class="seccion">
+
+            <div class="titulo-seccion">
+                <span class="etiqueta">LOS GRANDES CLUBES</span>
+                <h2>Equipos destacados</h2>
+                <p>Conoce algunos de los clubes más reconocidos del fútbol.</p>
+            </div>
+
+            <div class="contenedor-equipos">
+
+                <article class="tarjeta-equipo">
+                    <div class="escudo">
+                        <span class="sigla">RM</span>
+                        <img src="img/Real marid.jpg" alt="Escudo del Real Madrid">
+                    </div>
+
+                    <h3>Real Madrid</h3>
+                    <p>España</p>
+                    <span class="dato-equipo">LaLiga</span>
+
+                    <button class="boton-info" data-equipo="real-madrid">
+                        Ver información →
+                    </button>
+                </article>
+
+                <article class="tarjeta-equipo">
+                    <div class="escudo">
+                        <span class="sigla">FCB</span>
+                        <img src="img/Fc barcelona.jpg" alt="Escudo del Barcelona">
+                    </div>
+
+                    <h3>FC Barcelona</h3>
+                    <p>España</p>
+                    <span class="dato-equipo">LaLiga</span>
+
+                    <button class="boton-info" data-equipo="barcelona">
+                        Ver información →
+                    </button>
+                </article>
+
+                <article class="tarjeta-equipo">
+                    <div class="escudo">
+                        <span class="sigla">MCI</span>
+                        <img src="img/Manchester City.jpg" alt="Escudo del Manchester City">
+                    </div>
+
+                    <h3>Manchester City</h3>
+                    <p>Inglaterra</p>
+                    <span class="dato-equipo">Premier League</span>
+
+                    <button class="boton-info" data-equipo="manchester-city">
+                        Ver información →
+                    </button>
+                </article>
+
+                <article class="tarjeta-equipo">
+                    <div class="escudo">
+                        <span class="sigla">LFC</span>
+                        <img src="img/Liverpool.jpg" alt="Escudo del Liverpool">
+                    </div>
+
+                    <h3>Liverpool</h3>
+                    <p>Inglaterra</p>
+                    <span class="dato-equipo">Premier League</span>
+
+                    <button class="boton-info" data-equipo="liverpool">
+                        Ver información →
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- JUGADORES -->
+        <section id="jugadores" class="seccion seccion-alterna">
+
+            <div class="titulo-seccion">
+                <span class="etiqueta">TALENTO Y LEYENDAS</span>
+                <h2>Jugadores destacados</h2>
+                <p>Algunas de las grandes figuras del fútbol.</p>
+            </div>
+
+            <div class="contenedor-jugadores">
+
+                <article class="tarjeta-jugador">
+                    <div class="foto-jugador">
+                        <img src="img/Messi.jpg" alt="Lionel Messi">
+                    </div>
+                    <div class="info-jugador">
+                        <span class="pais-jugador">ARGENTINA</span>
+                        <h3>Lionel Messi</h3>
+                        <p>Delantero</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-jugador">
+                    <div class="foto-jugador">
+                        <img src="img/Ronaldo.jpg" alt="Cristiano Ronaldo">
+                    </div>
+                    <div class="info-jugador">
+                        <span class="pais-jugador">PORTUGAL</span>
+                        <h3>Cristiano Ronaldo</h3>
+                        <p>Delantero</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-jugador">
+                    <div class="foto-jugador">
+                        <img src="img/Mbappe.jpg" alt="Kylian Mbappé">
+                    </div>
+                    <div class="info-jugador">
+                        <span class="pais-jugador">FRANCIA</span>
+                        <h3>Kylian Mbappé</h3>
+                        <p>Delantero</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-jugador">
+                    <div class="foto-jugador">
+                        <img src="img/lamine.jpg" alt="Lamine Yamal">
+                    </div>
+                    <div class="info-jugador">
+                        <span class="pais-jugador">ESPAÑA</span>
+                        <h3>Lamine Yamal</h3>
+                        <p>Extremo</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PARTIDOS -->
+        <section id="partidos" class="seccion">
+
+            <div class="titulo-seccion">
+                <span class="etiqueta">ENCUENTROS</span>
+                <h2>Partidos destacados</h2>
+                <p>Encuentros de ejemplo para nuestra página.</p>
+            </div>
+
+            <div class="contenedor-partidos">
+
+                <article class="tarjeta-partido">
+                    <span class="liga">LALIGA</span>
+
+                    <div class="enfrentamiento">
+                        <div>
+                            <strong>RM</strong>
+                            <h3>Real Madrid</h3>
+                        </div>
+
+                        <span class="versus">VS</span>
+
+                        <div>
+                            <strong>FCB</strong>
+                            <h3>Barcelona</h3>
+                        </div>
+                    </div>
+
+                    <span class="estado-partido">Por programar</span>
+                </article>
+
+                <article class="tarjeta-partido">
+                    <span class="liga">PREMIER LEAGUE</span>
+
+                    <div class="enfrentamiento">
+                        <div>
+                            <strong>LFC</strong>
+                            <h3>Liverpool</h3>
+                        </div>
+
+                        <span class="versus">VS</span>
+
+                        <div>
+                            <strong>MCI</strong>
+                            <h3>Man. City</h3>
+                        </div>
+                    </div>
+
+                    <span class="estado-partido">Por programar</span>
+                </article>
+
+                <article class="tarjeta-partido">
+                    <span class="liga">LIGA COLOMBIANA</span>
+
+                    <div class="enfrentamiento">
+                        <div>
+                            <strong>AN</strong>
+                            <h3>Atlético Nacional</h3>
+                        </div>
+
+                        <span class="versus">VS</span>
+
+                        <div>
+                            <strong>MIL</strong>
+                            <h3>Millonarios</h3>
+                        </div>
+                    </div>
+
+                    <span class="estado-partido">Por programar</span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- NOTICIAS -->
+        <section id="noticias" class="seccion seccion-alterna">
+
+            <div class="titulo-seccion">
+                <span class="etiqueta">ACTUALIDAD</span>
+                <h2>Últimas noticias</h2>
+                <p>Contenido informativo de muestra para FútbolZone.</p>
+            </div>
+
+            <div class="contenedor-noticias">
+
+                <article class="tarjeta-noticia">
+                    <div class="icono-noticia">🌍</div>
+                    <span>FÚTBOL INTERNACIONAL</span>
+                    <h3>Las grandes estrellas del fútbol mundial</h3>
+                    <p>
+                        Conoce a los jugadores que destacan
+                        en las principales competiciones.
+                    </p>
+                </article>
+
+                <article class="tarjeta-noticia">
+                    <div class="icono-noticia">🏆</div>
+                    <span>COMPETICIONES</span>
+                    <h3>Los torneos más importantes</h3>
+                    <p>
+                        Descubre las competiciones que
+                        mantienen la emoción del fútbol.
+                    </p>
+                </article>
+
+                <article class="tarjeta-noticia">
+                    <div class="icono-noticia">🇨🇴</div>
+                    <span>FÚTBOL COLOMBIANO</span>
+                    <h3>El talento colombiano</h3>
+                    <p>
+                        Conoce más sobre los clubes y
+                        futbolistas de nuestro país.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- MENSAJE SIN RESULTADOS -->
+        <div id="sin-resultados" class="sin-resultados" hidden>
+            <span>🔎</span>
+            <h2>No encontramos resultados</h2>
+            <p>Intenta buscar otro equipo, jugador, partido o noticia.</p>
+        </div>
+
+    </main>
+
+    <!-- VENTANA DE INFORMACIÓN -->
+    <div class="modal" id="modal" hidden>
+        <div class="modal-contenido">
+            <button class="cerrar-modal" id="cerrar-modal" aria-label="Cerrar">
+                ×
+            </button>
+
+            <span class="etiqueta">FÚTBOLZONE</span>
+            <h2 id="modal-titulo">Información del equipo</h2>
+            <div id="modal-informacion"></div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <a href="#inicio" class="logo">⚽ Fútbol<span>Zone</span></a>
+
+        <p>La pasión por el fútbol en un solo lugar.</p>
+
+        <small>© 2026 FútbolZone. Proyecto educativo.</small>
+
+        <div class="creditos">
+            Imágenes: Wikimedia Commons. Consulta las licencias
+            y atribuciones de cada fotografía en sus páginas originales.
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
