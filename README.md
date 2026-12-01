@@ -36,7 +36,7 @@ directamente con GitHub Pages.
 
 ## Características
 
-| | |
+| Característica | Detalle |
 | --- | --- |
 | **Búsqueda instantánea** | Filtra equipos, jugadores, partidos y noticias en tiempo real; muestra un estado vacío cuando no hay coincidencias. |
 | **Fichas de club** | Cada equipo abre una ventana modal con país, liga y una breve descripción. Se cierra con el botón, con `Esc` o haciendo clic fuera. |
