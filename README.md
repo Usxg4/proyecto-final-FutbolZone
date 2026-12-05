@@ -121,3 +121,9 @@ página original.
 ## Licencia
 
 Distribuido bajo la licencia [MIT](LICENSE). © 2026 FútbolZone.
+
+## ✨ Funcionalidades principales
+
+* Navegación intuitiva entre las secciones del sitio.
+* Diseño responsive adaptable a dispositivos móviles, tabletas y escritorio.
+* Secciones dinámicas con interactividad en JavaScript (partidos, noticias y equipos destacados).
