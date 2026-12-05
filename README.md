@@ -127,3 +127,9 @@ Distribuido bajo la licencia [MIT](LICENSE). © 2026 FútbolZone.
 * Navegación intuitiva entre las secciones del sitio.
 * Diseño responsive adaptable a dispositivos móviles, tabletas y escritorio.
 * Secciones dinámicas con interactividad en JavaScript (partidos, noticias y equipos destacados).
+
+## 🔮 Mejoras futuras
+
+*  Integrar consumo de API externa para actualizar resultados de partidos en tiempo real.
+*  Agregar modo oscuro (Dark Mode) con persistencia en `localStorage`.
+*  Implementar filtros de búsqueda por equipo y fecha en la sección de noticias. ponga eso
